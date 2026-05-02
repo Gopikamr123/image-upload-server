@@ -1,0 +1,29 @@
+{
+  "name": "image-upload-server",
+  "version": "1.0.0",
+  "description": "Scalable Image Upload Server\r 🚀 Overview\r A backend system that uses NGINX as a load balancer to distribute traffic across multiple Node.js instances, uploading images directly to AWS S3.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gopikamr123/image-upload-server.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Gopikamr123/image-upload-server/issues"
+  },
+  "homepage": "https://github.com/Gopikamr123/image-upload-server#readme",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1041.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "multer-s3": "^3.0.1"
+  }
+}
